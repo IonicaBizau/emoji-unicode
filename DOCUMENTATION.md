@@ -20,3 +20,14 @@ Get the unicode code points of an emoji in base 16.
 #### Return
 - **String** The unicode code points.
 
+
+### `emojiUnicode.standard(input)`
+Get the unicode code points of an emoji in the standard format used by
+the Unicode charts (e.g. `U+00A9 U+FE0F`): uppercase, prefixed with `U+`
+and padded with zeros to at least four hex digits.
+
+#### Params
+- **String** `input`: The emoji character.
+
+#### Return
+- **String** The unicode code points in standard format.

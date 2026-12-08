@@ -15,4 +15,12 @@ tester.describe("✨", t => {
         t.expect(toUnicode("⭕")).toEqual("2b55");
         t.expect(toUnicode("🇳🇱")).toEqual("1f1f3 1f1f1");
     });
+    t.should("get unicode codes in standard format", () => {
+        t.expect(toUnicode.standard("📻")).toEqual("U+1F4FB");
+        t.expect(toUnicode.standard("©️")).toEqual("U+00A9 U+FE0F");
+        t.expect(toUnicode.standard("#️⃣")).toEqual("U+0023 U+FE0F U+20E3");
+        t.expect(toUnicode.standard("👯‍♂️")).toEqual("U+1F46F U+200D U+2642 U+FE0F");
+        t.expect(toUnicode.standard("⭕")).toEqual("U+2B55");
+        t.expect(toUnicode.standard("")).toEqual("");
+    });
 });
